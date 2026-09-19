@@ -5,9 +5,16 @@ on:
   push:
     branches: [main]
 
+  workflow_dispatch:
+
+concurrency:
+  group: directional-friction-spatial-competition-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,6 +27,7 @@ jobs:
 
   paper:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

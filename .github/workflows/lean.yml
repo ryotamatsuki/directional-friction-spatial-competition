@@ -2,6 +2,7 @@ name: Lean formalization
 
 on:
   push:
+    branches: [main]
     paths:
       - 'formal/**'
       - 'lean-toolchain'
@@ -15,9 +16,14 @@ on:
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 
+concurrency:
+  group: directional-friction-spatial-competition-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   lean:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - name: Install elan

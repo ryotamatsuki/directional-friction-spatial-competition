@@ -7,9 +7,9 @@ Research repository for a transport-economics / spatial-competition theory paper
 - Canonical workflow: `ryotamatsuki/research-paper-workflow` v1.1.
 - Workflow release SHA: `488e5ab06c207909296a7564eaf9066f7f94319c`.
 - Theory freeze: `DFSC-THEORY-2026-09-04-v1`.
-- Current stage: **Stage 13 — Full-Paper Integration**.
-- Verdict: **INTEGRATED MANUSCRIPT READY FOR SUBMISSION QA**.
-- Primary target: **Economics of Transportation**.
+- Current journal status: **Rejected after external review on 2026-12-18; redevelopment decision pending**.
+- Historical theory/manuscript freeze remains unchanged; no new submission is recorded.
+- Previous target: **Economics of Transportation**.
 - Publication route: **standard subscription / non-OA; zero mandatory author fee**.
 
 The rejected Economics Bulletin route and the later exogenous `theta(y-x)_+` exploration are archived history only. They are not the canonical theory.

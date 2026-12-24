@@ -1,12 +1,12 @@
 # Project Status
 
-Last updated: 2026-09-05
+Last updated: 2026-12-24
 
 ## Current state
 
-**Submitted to Economics of Transportation**
+**Rejected after external review on 2026-12-18; redevelopment decision pending**
 
-Scientific/editorial verdict: `THEORY_FROZEN / SUBMITTED`
+Scientific/editorial verdict: `THEORY_FROZEN / REJECTED_AFTER_EXTERNAL_REVIEW`
 
 Theory freeze remains authoritative:
 
@@ -26,9 +26,9 @@ Journal evidence dated 2026-09-05 confirms:
 - manuscript receipt;
 - handling editor confirmation.
 
-Certified status: **SUBMITTED / RECEIVED; HANDLING EDITOR CONFIRMED**.
+Historical status: **SUBMITTED / RECEIVED; HANDLING EDITOR CONFIRMED**.
 
-Do not infer `UNDER REVIEW` or any later editorial state without journal/publisher evidence.
+Current status: **REJECTED AFTER EXTERNAL REVIEW — 2026-12-18**. No revision invitation or subsequent submission is recorded. Original theory freeze remains unchanged.
 
 ## Publication route
 
@@ -77,6 +77,4 @@ The integrated prose, metadata, disclosure sections, and submission-preparation 
 
 ## Next action
 
-Monitor the **next journal-confirmed editorial status**.
-
-Do not reopen frozen theory or inflate contribution claims while the manuscript is in journal processing unless a referee/editor decision creates an explicit revision obligation.
+Reassess the research question and model before choosing redevelopment or pause. Preserve the original submitted theory and do not infer a new submission.
